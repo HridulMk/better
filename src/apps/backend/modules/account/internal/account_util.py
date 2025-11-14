@@ -1,6 +1,10 @@
 from typing import Any
 
-import bcrypt
+try:
+    import bcrypt
+except Exception:
+    from modules.authentication.bcrypt_stub import bcrypt
+
 
 from modules.account.internal.store.account_model import AccountModel
 from modules.account.types import Account

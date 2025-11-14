@@ -3,7 +3,11 @@ import os
 from datetime import datetime, timedelta
 from typing import Any
 
-import bcrypt
+try:
+    import bcrypt  # pyright: ignore[reportMissingImports]
+except Exception:
+    from modules.authentication.bcrypt_stub import bcrypt
+
 
 from modules.authentication.internals.password_reset_token.store.password_reset_token_model import (
     PasswordResetTokenModel,

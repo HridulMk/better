@@ -17,6 +17,7 @@ from modules.authentication.types import (
     PasswordResetToken,
     VerifyOTPParams,
 )
+
 from modules.config.config_service import ConfigService
 from modules.notification.email_service import EmailService
 from modules.notification.sms_service import SMSService
